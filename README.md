@@ -3,7 +3,7 @@
 
 ### Student | AI & Machine Learning Enthusiast
 
-I'm passionate about building software, exploring artificial intelligence, and solving real-world problems through code.
+I'm a student, passionate about building software, exploring artificial intelligence, and solving real-world problems through code.
 
 - 🔭 Currently working on interesting projects.
 - 🌱 Exploring Computer Science.
