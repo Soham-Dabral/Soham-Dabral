@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**Soham-Dabral/Soham-Dabral** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey there! 👋 I'm TheDailyError (Soham Dabral)
 
-Here are some ideas to get you started:
+### Student | AI & Machine Learning Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about building software, exploring artificial intelligence, and solving real-world problems through code.
+
+- 🔭 Currently working on interesting projects.
+- 🌱 Exploring Computer Science.
+- 💻 Interested in automation and intelligent systems.
+- 🚀 Always learning and building something new.
+
+### 🛠️ Tech Stack
+
+- Languages: Python (learning C/C++ and web-dev)
+- Interests: AI, Machine Learning, Automation
+- Tools: Git, GitHub, VS Code
+
+### 📌 Featured Projects
+
+- **Euler** – My personal desktop assistant project (mostly hardcoded).
+- **Neural Networks** – Exploring neural networks and machine learning (initial phase).
+
+### 🤝 Let's Connect
+
+- 💻 GitHub: [@Soham-Dabral](https://github.com/Soham-Dabral)
+- 💼 LinkedIn: [Soham Dabral](https://www.linkedin.com/in/soham-dabral-76316a3aa/)
