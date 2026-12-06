@@ -1,7 +1,7 @@
 
 # Hey there! 👋 I'm TheDailyError (Soham Dabral)
 
-### Student | AI & Machine Learning Enthusiast
+### Student | Computer Science Enthusiast
 
 I'm a student, passionate about building software, exploring artificial intelligence, and solving real-world problems through code.
 
