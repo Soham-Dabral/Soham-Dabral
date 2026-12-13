@@ -1,5 +1,5 @@
 
-# Hey there! 👋 I'm TheDailyError (Soham Dabral)
+# Hey there! 👋 I'm theDailyError (Soham Dabral)
 
 ### Student | Computer Science Enthusiast
 
